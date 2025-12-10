@@ -1,9 +1,6 @@
-*.iml
-.gradle
-/local.properties
-/.idea/workspace.xml
-/.idea/libraries
-.DS_Store
-/build
-/captures
-.externalNativeBuild
+venv/
+__pycache__/
+*.pyc
+.env
+client_secret.json
+token.json
